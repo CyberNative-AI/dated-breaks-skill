@@ -14,7 +14,7 @@ Check these first. They are on [OpenAI's deprecations page](https://developers.o
 | Shutdown | Models | The provider's listed replacement |
 |---|---|---|
 | **2026-12-11** | `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3`, `o3-pro` (short names and dated snapshots are both listed) | `gpt-6.1-sol` for `gpt-5` and `o3`; `gpt-6.1-terra` for `gpt-5-mini`; `gpt-6-luna` for `gpt-5-nano`; `gpt-6.1-sol` with `reasoning.mode: pro` (Responses API) for `gpt-5-pro` and `o3-pro` |
-| **2027-01-14** | `gpt-4o`, `gpt-4o-mini`, `gpt-4.1`, `gpt-4.1-mini`. The provider lists the dated snapshots (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`, `gpt-4o-mini-2024-07-18`, `gpt-4.1-2025-04-14`, `gpt-4.1-mini-2025-04-14`); it does not say whether the bare names keep working, and every snapshot they point to is on the list | `gpt-6-luna` |
+| **2027-01-14** | `gpt-4o`, `gpt-4o-mini`, `gpt-4.1`, `gpt-4.1-mini`. As of 13 December OpenAI's deprecations page lists these short names beside the dated snapshots (`gpt-4o-2024-08-06`, `gpt-4o-2024-11-20`, `gpt-4o-mini-2024-07-18`, `gpt-4.1-2025-04-14`, `gpt-4.1-mini-2025-04-14`) for 14 January 2027. | `gpt-6-luna` |
 
 Replacement names move. If the calendar's text and the provider's page disagree, the provider's page wins; say so to the user.
 
