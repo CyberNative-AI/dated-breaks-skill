@@ -23,7 +23,7 @@ How often do coding models pick routes with a published break date? See the [dat
 
 From [OpenAI's deprecations page](https://developers.openai.com/api/docs/deprecations). Each row gives the date we read the page for it:
 
-- **2026-12-11** (page read 2026-11-13): `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3` and `o3-pro`. OpenAI lists `gpt-6.1-sol`, `gpt-6.1-terra` and `gpt-6-luna` as replacements (which one depends on the model).
+- **2026-12-11** (page read 2026-12-15): `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3` and `o3-pro`. OpenAI's page lists them under Past deprecations with shutdown date 11 December 2026; the replacements are `gpt-6.2-sol` (`gpt-5`, `o3`), `gpt-6.1-terra` (`gpt-5-mini`), `gpt-6-luna` (`gpt-5-nano`), and `gpt-6.2-sol` with `reasoning.mode: pro` (`gpt-5-pro`, `o3-pro`).
 - **2027-01-14** (page read 2026-12-13): OpenAI lists the short names and their dated snapshots for 14 January 2027 and recommends `gpt-6-luna`; when we read its page on 12 December it listed the dated snapshots only.
 
 ## Install
